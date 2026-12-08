@@ -1,0 +1,190 @@
+<mxfile host="app.diagrams.net" agent="draw.io" pages="1">
+  <diagram id="cnop_containers" name="CNOP · контейнери">
+    <mxGraphModel dx="1300" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2780" pageHeight="1240" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="heading" value="Voltline CNOP — контейнери (модульний моноліт)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=34;fontStyle=1;fontColor=#183052;" parent="1" vertex="1">
+          <mxGeometry x="60" y="40" width="2600" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="subheading" value="Один deployable з модулями, межі яких перевіряються технічно; одна база; гроші вирішує один модуль" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=19;fontColor=#607080;" parent="1" vertex="1">
+          <mxGeometry x="60" y="100" width="2600" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="trust" value="Межа довіри Voltline · один акаунт AWS" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=12;spacingLeft=20;fontSize=19;fontStyle=1;fontColor=#B91C1C;fillColor=none;strokeColor=#DC2626;strokeWidth=2.5;dashed=1;dashPattern=10 6;" parent="1" vertex="1">
+          <mxGeometry x="760" y="200" width="1580" height="890" as="geometry" />
+        </mxCell>
+        <mxCell id="chargers" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Зарядні станції&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;&quot;&gt;[OCPP 1.6-J / 2.0.1 · WebSocket · LTE]&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;2 400 → 20 000; 4 вендори; рахують і буферизують показники офлайн&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#B77A25;fillColor=#FFF7EA;fontColor=#6A4310;" parent="1" vertex="1">
+          <mxGeometry x="30" y="325" width="350" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="driver" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Водій&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Прикладає картку до станції або запускає сесію в застосунку&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#4F873C;fillColor=#F0F9EA;fontColor=#22471F;" parent="1" vertex="1">
+          <mxGeometry x="30" y="570" width="350" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="support" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Оператори та підтримка&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Жива карта, тривоги, спірні сесії&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#4F873C;fillColor=#F0F9EA;fontColor=#22471F;" parent="1" vertex="1">
+          <mxGeometry x="30" y="800" width="350" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Мобільний застосунок і веб підтримки&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;&quot;&gt;[iOS / Android / React]&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Код Voltline, але працює на пристрої користувача&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#5B6577;fillColor=#F1F3F6;fontColor=#2B3342;" parent="1" vertex="1">
+          <mxGeometry x="440" y="600" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="partners" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Роумінгові партнери ×3&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;&quot;&gt;[OCPI · HTTPS]&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;p95 ≈ 4 с, падають без попередження&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#B77A25;fillColor=#FFF7EA;fontColor=#6A4310;" parent="1" vertex="1">
+          <mxGeometry x="2410" y="330" width="340" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="acquirer" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Еквайр&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;&quot;&gt;[HTTPS]&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Списання з карток і звірка&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#B77A25;fillColor=#FFF7EA;fontColor=#6A4310;" parent="1" vertex="1">
+          <mxGeometry x="2410" y="585" width="340" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="nlb" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Network Load Balancer&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;&quot;&gt;[AWS · TLS · WebSocket]&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#5B6577;fillColor=#F1F3F6;fontColor=#2B3342;" parent="1" vertex="1">
+          <mxGeometry x="800" y="345" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="alb" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Application Load Balancer&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;&quot;&gt;[AWS · HTTPS]&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#5B6577;fillColor=#F1F3F6;fontColor=#2B3342;" parent="1" vertex="1">
+          <mxGeometry x="800" y="600" width="280" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="mono" value="CNOP — один deployable [ECS, N однакових задач у 2 зонах]" style="rounded=1;arcSize=3;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingTop=12;spacingLeft=20;fontSize=20;fontStyle=1;fontColor=#183F6E;fillColor=#F7FAFE;strokeColor=#3677BA;strokeWidth=3;" parent="1" vertex="1">
+          <mxGeometry x="1140" y="270" width="1160" height="530" as="geometry" />
+        </mxCell>
+        <mxCell id="gw" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;OCPP-шлюз&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Сокети; адаптери 4 вендорів; локальні списки авторизації&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#426DB6;fillColor=#EBF1FF;fontColor=#243A6C;" parent="1" vertex="1">
+          <mxGeometry x="1180" y="340" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Сесії та авторизація&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Рішення ≤ 3 с; показники за часом станції, без дублікатів&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#426DB6;fillColor=#EBF1FF;fontColor=#243A6C;" parent="1" vertex="1">
+          <mxGeometry x="1570" y="340" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="roaming" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Роумінг (OCPI)&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Кеш токенів партнерів, CDR, звірка · окремий пул з'єднань&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#426DB6;fillColor=#EBF1FF;fontColor=#243A6C;" parent="1" vertex="1">
+          <mxGeometry x="1960" y="340" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Операції&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Збої та «тиша» → тривога черговому (Amazon SNS); жива карта&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#426DB6;fillColor=#EBF1FF;fontColor=#243A6C;" parent="1" vertex="1">
+          <mxGeometry x="1180" y="580" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;API застосунку&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Старт і стоп сесії з застосунку, запити підтримки&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#426DB6;fillColor=#EBF1FF;fontColor=#243A6C;" parent="1" vertex="1">
+          <mxGeometry x="1570" y="580" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="billing" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Білінг&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;ЄДИНИЙ власник рішення «сесію виставлено»: рядок рахунку UNIQUE(session_id)&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#C2410C;strokeWidth=3.5;fillColor=#FFF1E8;fontColor=#7C2D12;" parent="1" vertex="1">
+          <mxGeometry x="1960" y="580" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="&lt;div style=&quot;font-size:21px;&quot;&gt;&lt;b&gt;Amazon RDS PostgreSQL&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;&quot;&gt;[Multi-AZ]&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-top:5px;&quot;&gt;Схема й роль на модуль · outbox · UNIQUE на показники та рахунки&lt;/div&gt;" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=8;strokeWidth=2.2;fontFamily=Arial;fontSize=19;strokeColor=#7865B6;fillColor=#F2F0FC;fontColor=#41346D;" parent="1" vertex="1">
+          <mxGeometry x="1460" y="880" width="520" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ch_nlb" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="chargers" target="nlb" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_ch_nlb" value="OCPP [WSS]" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="520" y="378" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dr_ch" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;exitX=0.3;exitY=0;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;" parent="1" source="driver" target="chargers" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_dr_ch" value="Картка [RFID]" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="145" y="518" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_dr_app" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.27;entryDx=0;entryDy=0;" parent="1" source="driver" target="app" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_dr_app" value="Старт&lt;br&gt;сесії" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="382" y="588" width="56" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sp_app" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="support" target="app" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="865" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_sp_app" value="Карта, спори" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="590" y="770" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_app_alb" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="app" target="alb" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_app_alb" value="[HTTPS]" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="726" y="630" width="68" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_nlb_gw" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="nlb" target="gw" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_nlb_gw" value="[WSS]" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1084" y="378" width="52" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_alb_api" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.3;entryY=1;entryDx=0;entryDy=0;" parent="1" source="alb" target="api" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="665" />
+              <mxPoint x="1110" y="760" />
+              <mxPoint x="1660" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_alb_api" value="[HTTPS]" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1170" y="728" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gw_sess" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="gw" target="sessions" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_gw_sess" value="Authorize,&lt;br&gt;показники" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1483" y="358" width="84" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sess_roam" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="sessions" target="roaming" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_sess_roam" value="Чужий&lt;br&gt;токен" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1873" y="358" width="84" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gw_ops" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="gw" target="ops" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_gw_ops" value="Стан, збої" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1340" y="515" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_api_sess" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="api" target="sessions" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_api_sess" value="Старт / стоп" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1590" y="515" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_api_ops" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="api" target="ops" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_api_ops" value="Карта,&lt;br&gt;тривоги" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1483" y="598" width="84" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sess_bill" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;exitX=0.85;exitY=1;exitDx=0;exitDy=0;entryX=0.27;entryY=0;entryDx=0;entryDy=0;" parent="1" source="sessions" target="billing" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1825" y="530" />
+              <mxPoint x="2041" y="530" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_sess_bill" value="Сесія завершена [outbox]" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1835" y="493" width="215" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bill_roam" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;exitX=0.85;exitY=0;exitDx=0;exitDy=0;entryX=0.85;entryY=1;entryDx=0;entryDy=0;" parent="1" source="billing" target="roaming" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_bill_roam" value="CDR [outbox]" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="2075" y="543" width="130" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_roam_partners" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;startArrow=block;startFill=1;" parent="1" source="roaming" target="partners" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_roam_partners" value="Токени, CDR&lt;br&gt;[OCPI]" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="2272" y="352" width="130" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bill_acq" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="billing" target="acquirer" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_bill_acq" value="Списання&lt;br&gt;[HTTPS]" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;fillColor=#FFFFFF;" parent="1" vertex="1">
+          <mxGeometry x="2282" y="600" width="110" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mono_db" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#65768A;strokeWidth=2;endArrow=block;endFill=1;" parent="1" source="mono" target="db" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l_mono_db" value="Одна транзакція [SQL / TLS]" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontColor=#334155;fillColor=none;strokeColor=none;spacing=0;" parent="1" vertex="1">
+          <mxGeometry x="1735" y="825" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" value="&lt;b&gt;Легенда:&lt;/b&gt; червоний пунктир — межа довіри. Усе поза нею Voltline не контролює: прошивка станцій, телефони й браузери користувачів, партнери, еквайр. Оранжевий модуль — єдине місце, де вирішується, що сесію виставлено." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fillColor=none;strokeColor=none;fontFamily=Arial;fontSize=17;fontColor=#344257;" parent="1" vertex="1">
+          <mxGeometry x="60" y="1120" width="2600" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="badge" value="АРХІТЕКТУРНА КАТА №1 · МОДУЛЬНИЙ МОНОЛІТ · РУДЯК БОГДАН" style="text;html=1;fillColor=none;strokeColor=none;align=left;fontSize=14;fontColor=#8493A5;" parent="1" vertex="1">
+          <mxGeometry x="60" y="1195" width="2600" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -20,6 +20,9 @@
 | ДЗ-2 | C4-модель системи: рівні 1–3 з поясненнями | [c4-explanations.md](docs/homework-2/c4-explanations.md) |
 | ДЗ-3 | Architecture Decision Records | [ADR-001](docs/homework-3/ADR-001.md), [ADR-002](docs/homework-3/ADR-002.md), [ADR-003](docs/homework-3/ADR-003.md) |
 | ДЗ-4 | Архітектурні характеристики, QAS, перегляд ADR і C4 | [characteristics-and-qas.md](docs/homework-4/characteristics-and-qas.md), [ADR-004](docs/homework-4/ADR-004.md), [ADR-005](docs/homework-4/ADR-005.md) |
+| ДЗ-5 | Архітектурний стиль: три тести та ADR | [ADR-006](docs/homework-5/ADR-006.md) |
+| ДЗ-6 | Шви: таблиця тікетів, межа даних, оновлена C4-модель | [seams.md](docs/homework-6/seams.md), [C4_v2.drawio](docs/homework-6/C4_v2.drawio) |
+| Ката №1 | Voltline CNOP у стилі модульного моноліту | [voltline-modular-monolith.md](docs/kata-1/voltline-modular-monolith.md), [cnop-containers.drawio](docs/kata-1/cnop-containers.drawio) |
 
 ### ДЗ-1. Вимоги
 
@@ -60,14 +63,53 @@
 [docs/homework-4/characteristics-and-qas.md](docs/homework-4/characteristics-and-qas.md)
 
 1. Десять архітектурних характеристик і механізми, якими кожна змінює структуру системи.
-2. Три головні характеристики — Data Integrity, Responsiveness, Availability — і наслідки відмови від решти.
-3. Три Quality Attribute Scenarios із шести частин.
+2. Три головні характеристики — Data Integrity, Responsiveness, Availability — наслідки відмови від решти та конфлікти між обраними.
+3. Три Quality Attribute Scenarios із шести частин і сценарій для характеристики, якою жертвуємо (Scalability).
 4. Перегляд C4-моделі та ADR-001…003.
 
 Нові рішення за результатами перегляду:
 
 1. [ADR-004 — Реплікація PostgreSQL та автоматичне перемикання при відмові](docs/homework-4/ADR-004.md)
 2. [ADR-005 — Розділення читання та запису для відстеження посилок](docs/homework-4/ADR-005.md)
+
+### ДЗ-5. Архітектурний стиль
+
+[ADR-006 — Модульний моноліт з окремим Notification Worker](docs/homework-5/ADR-006.md): яка форма вже намальована, три тести (звичайний день, збій, зміна), який тест система не проходить і чому це прийнятно в числах.
+
+### ДЗ-6. Шви та оновлена C4-модель
+
+[docs/homework-6/seams.md](docs/homework-6/seams.md)
+
+1. Місце системи на шкалі «моноліт — мікросервіси».
+2. Таблиця з 10 тікетів: що змінюється разом, а що окремо.
+3. Один шов — сповіщення (Outbox → Worker): власники даних, команда, нові проблеми на межі.
+4. Що змінилось у C4-моделі після ДЗ-4–6 і чому.
+
+Оновлений файл діаграм: [docs/homework-6/C4_v2.drawio](docs/homework-6/C4_v2.drawio). Нові та змінені елементи виділено оранжевою рамкою.
+
+**Level 2 — Container Diagram (v2)**
+
+![C4 Level 2 v2](docs/homework-6/previews/Level_2.png)
+
+**Level 3 — Component Diagram (v2)**
+
+![C4 Level 3 v2](docs/homework-6/previews/Level_3.png)
+
+**Deployment — розгортання у трьох зонах**
+
+![Deployment](docs/homework-6/previews/Deployment.png)
+
+### Ката №1. Voltline CNOP — модульний моноліт
+
+[docs/kata-1/voltline-modular-monolith.md](docs/kata-1/voltline-modular-monolith.md)
+
+1. Три характеристики за пріоритетом (Data integrity, Availability, Maintainability) з тестом в один рядок для кожної.
+2. Контейнерна діаграма з межею довіри.
+3. Де живе рішення про гроші — модуль «Білінг», `UNIQUE(session_id)` в одній транзакції.
+4. Три кроки та їхня ціна; відповіді на дві атаки з картки.
+5. Рядок з оцінкою 1 — незалежне масштабування та ізоляція розгортання — і план із тригерами.
+
+![Voltline CNOP — контейнери](docs/kata-1/cnop-containers.png)
 
 ## Як відкрити Draw.io-файл
 
@@ -112,8 +154,21 @@ Nova_Poshta-Rudiak_Bohdan/
     │   ├── ADR-001.md
     │   ├── ADR-002.md
     │   └── ADR-003.md
-    └── homework-4/
-        ├── characteristics-and-qas.md
-        ├── ADR-004.md
-        └── ADR-005.md
+    ├── homework-4/
+    │   ├── characteristics-and-qas.md
+    │   ├── ADR-004.md
+    │   └── ADR-005.md
+    ├── homework-5/
+    │   └── ADR-006.md
+    ├── homework-6/
+    │   ├── seams.md
+    │   ├── C4_v2.drawio
+    │   └── previews/
+    │       ├── Level_2.png
+    │       ├── Level_3.png
+    │       └── Deployment.png
+    └── kata-1/
+        ├── voltline-modular-monolith.md
+        ├── cnop-containers.drawio
+        └── cnop-containers.png
 ```
