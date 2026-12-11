@@ -22,6 +22,7 @@
 | ДЗ-4 | Архітектурні характеристики, QAS, перегляд ADR і C4 | [characteristics-and-qas.md](docs/homework-4/characteristics-and-qas.md), [ADR-004](docs/homework-4/ADR-004.md), [ADR-005](docs/homework-4/ADR-005.md) |
 | ДЗ-5 | Архітектурний стиль: три тести та ADR | [ADR-006](docs/homework-5/ADR-006.md) |
 | ДЗ-6 | Шви: таблиця тікетів, межа даних, оновлена C4-модель | [seams.md](docs/homework-6/seams.md), [C4_v2.drawio](docs/homework-6/C4_v2.drawio) |
+| ДЗ-7 | Таблиця збоїв: видача з післяплатою як сага з компенсаціями | [ADR-007](docs/homework-7/ADR-007.md) |
 | Ката №1 | Voltline CNOP у стилі модульного моноліту | [voltline-modular-monolith.md](docs/kata-1/voltline-modular-monolith.md), [cnop-containers.drawio](docs/kata-1/cnop-containers.drawio) |
 
 ### ДЗ-1. Вимоги
@@ -99,6 +100,16 @@
 
 ![Deployment](docs/homework-6/previews/Deployment.png)
 
+### ДЗ-7. Коли збій стається посередині
+
+[ADR-007 — Видача посилки з післяплатою: утримання коштів і сага з компенсаціями](docs/homework-7/ADR-007.md)
+
+1. Потік, що перетинає межу: видача з післяплатою (Backend API → платіжний провайдер, Worker → сервіс сповіщень).
+2. ADR: утримати → зафіксувати «Видано» → списати; координатор у модулі «Операції персоналу».
+3. Таблиця збоїв: для кожного кроку timeout, retry, ключ ідемпотентності, шлях назад і що бачить користувач.
+4. «А якщо відповідь не прийшла?»: спитати власника, звірка кожні 5 хв, людина — менеджер служби підтримки.
+5. Де гине дублікат, зокрема повторний скан «Прибуло у відділення».
+
 ### Ката №1. Voltline CNOP — модульний моноліт
 
 [docs/kata-1/voltline-modular-monolith.md](docs/kata-1/voltline-modular-monolith.md)
@@ -167,6 +178,8 @@ Nova_Poshta-Rudiak_Bohdan/
     │       ├── Level_2.png
     │       ├── Level_3.png
     │       └── Deployment.png
+    ├── homework-7/
+    │   └── ADR-007.md
     └── kata-1/
         ├── voltline-modular-monolith.md
         ├── cnop-containers.drawio
